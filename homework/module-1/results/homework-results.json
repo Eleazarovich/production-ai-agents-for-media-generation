@@ -1,0 +1,66 @@
+{
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "assets": [
+    {
+      "file": "fox-01.png",
+      "prompt": "A curious little red fox with a white chest and a green scarf, watercolor storybook illustration, soft colors, no text. The fox explores a forest.",
+      "seed": 1,
+      "generation_seconds": 6.305998249998083
+    },
+    {
+      "file": "fox-02.png",
+      "prompt": "A curious little red fox with a white chest and a green scarf, watercolor storybook illustration, soft colors, no text. The fox walks along a sunny beach.",
+      "seed": 2,
+      "generation_seconds": 4.150665375011158
+    },
+    {
+      "file": "fox-03.png",
+      "prompt": "A curious little red fox with a white chest and a green scarf, watercolor storybook illustration, soft colors, no text. The fox climbs a mountain path.",
+      "seed": 3,
+      "generation_seconds": 3.24871895799879
+    },
+    {
+      "file": "fox-04.png",
+      "prompt": "A curious little red fox with a white chest and a green scarf, watercolor storybook illustration, soft colors, no text. The fox discovers a field of flowers.",
+      "seed": 4,
+      "generation_seconds": 3.2085742500057677
+    },
+    {
+      "file": "fox-05.png",
+      "prompt": "A curious little red fox with a white chest and a green scarf, watercolor storybook illustration, soft colors, no text. The fox explores a snowy landscape.",
+      "seed": 5,
+      "generation_seconds": 3.6437526249937946
+    },
+    {
+      "file": "fox-06.png",
+      "prompt": "A curious little red fox with a white chest and a green scarf, watercolor storybook illustration, soft colors, no text. The fox visits a quiet lake.",
+      "seed": 6,
+      "generation_seconds": 3.553859082996496
+    },
+    {
+      "file": "fox-07.png",
+      "prompt": "A curious little red fox with a white chest and a green scarf, watercolor storybook illustration, soft colors, no text. The fox walks through an autumn park.",
+      "seed": 7,
+      "generation_seconds": 3.2838372500118567
+    },
+    {
+      "file": "fox-08.png",
+      "prompt": "A curious little red fox with a white chest and a green scarf, watercolor storybook illustration, soft colors, no text. The fox explores a garden at sunrise.",
+      "seed": 8,
+      "generation_seconds": 3.316420332994312
+    },
+    {
+      "file": "fox-09.png",
+      "prompt": "A curious little red fox with a white chest and a green scarf, watercolor storybook illustration, soft colors, no text. The fox crosses a little wooden bridge.",
+      "seed": 9,
+      "generation_seconds": 3.8319970830052625
+    },
+    {
+      "file": "fox-10.png",
+      "prompt": "A curious little red fox with a white chest and a green scarf, watercolor storybook illustration, soft colors, no text. The fox gazes at the stars from a hill.",
+      "seed": 10,
+      "generation_seconds": 3.3057953329989687
+    }
+  ],
+  "median_generation_seconds": 3.435139707995404
+}
